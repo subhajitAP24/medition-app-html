@@ -1,0 +1,1016 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff7ec,
+            #eefaf5,
+            #d9f2ff
+        );
+
+    color: #183b35;
+}
+
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+.app {
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    text-align: center;
+
+    padding: 40px 20px 25px;
+}
+
+
+.logo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+
+.logo span {
+    font-size: 42px;
+}
+
+
+.logo h1 {
+    font-size: 34px;
+
+    color: #164e43;
+}
+
+
+.header p {
+    margin-top: 10px;
+
+    color: #5d7973;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 92%;
+    max-width: 1050px;
+
+    margin: auto;
+
+    padding-bottom: 50px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.setup-card,
+.timer-card,
+.journey-card {
+    background: rgba(255, 255, 255, 0.9);
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(31, 89, 74, 0.12);
+}
+
+
+.setup-card {
+    text-align: center;
+}
+
+
+.setup-card h2,
+.journey-card h2 {
+    font-size: 25px;
+
+    color: #174f43;
+}
+
+
+.subtitle {
+    color: #78908a;
+
+    margin-top: 7px;
+}
+
+
+/* =========================
+   TIME BUTTONS
+========================= */
+
+.time-options {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+
+.time-btn {
+    border: 2px solid #b8ddd1;
+
+    background: #f4fcf9;
+
+    color: #286457;
+
+    padding: 12px 22px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+
+.time-btn:hover {
+    background: #dff5ed;
+
+    transform: translateY(-2px);
+}
+
+
+.time-btn.active {
+    background: #247a68;
+
+    color: white;
+
+    border-color: #247a68;
+}
+
+
+/* =========================
+   CUSTOM TIME
+========================= */
+
+.custom-time {
+    margin-top: 25px;
+}
+
+
+.custom-time label {
+    display: block;
+
+    color: #6d817c;
+
+    margin-bottom: 10px;
+}
+
+
+.custom-input {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+}
+
+
+.custom-input input {
+    width: 150px;
+
+    padding: 13px;
+
+    border: 2px solid #c5ddd6;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+}
+
+
+.custom-input input:focus {
+    border-color: #247a68;
+}
+
+
+#setCustomBtn {
+    cursor: pointer;
+}
+
+
+#setCustomBtn {
+    border: none;
+
+    background: #247a68;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   TIMER
+========================= */
+
+.timer-card {
+    text-align: center;
+
+    padding-top: 35px;
+}
+
+
+.status {
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    background: #e5f5ef;
+
+    color: #27705f;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+}
+
+
+.timer {
+    font-size: 80px;
+
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    color: #174f43;
+
+    margin-top: 15px;
+}
+
+
+.timer-label {
+    color: #8a9c97;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   PROGRESS
+========================= */
+
+.progress-container {
+    width: 85%;
+
+    margin: 30px auto;
+}
+
+
+.progress-info {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+
+    color: #718983;
+
+    font-size: 13px;
+}
+
+
+.progress-bar {
+    height: 13px;
+
+    background: #e0eee9;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.progress-fill {
+    height: 100%;
+
+    width: 0%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #55b99f,
+            #247a68
+        );
+
+    border-radius: 20px;
+
+    transition: width 0.5s linear;
+}
+
+
+/* =========================
+   CONTROLS
+========================= */
+
+.controls {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+.control-btn {
+    border: none;
+
+    padding: 14px 22px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.start-btn {
+    background: #247a68;
+
+    color: white;
+}
+
+
+.start-btn:hover {
+    background: #1b6556;
+}
+
+
+.pause-btn {
+    background: #f0d88c;
+
+    color: #604e12;
+}
+
+
+.reset-btn {
+    background: #edf1f0;
+
+    color: #53645f;
+}
+
+
+.control-btn:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   JOURNEY
+========================= */
+
+.journey-card {
+    overflow: hidden;
+}
+
+
+.journey-header {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+.journey-header p {
+    color: #7c908b;
+
+    margin-top: 7px;
+}
+
+
+/* Journey Layout */
+
+.journey {
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 15px;
+}
+
+
+.start-point,
+.end-point {
+    width: 80px;
+
+    text-align: center;
+
+    flex-shrink: 0;
+}
+
+
+.point-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #e5f5ef;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+}
+
+
+.start-point span,
+.end-point span {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #6c837c;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   WALKING AREA
+========================= */
+
+.walking-area {
+    height: 150px;
+
+    position: relative;
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.road {
+    position: absolute;
+
+    bottom: 20px;
+
+    left: 0;
+    right: 0;
+
+    height: 55px;
+
+    background: #d7e4e0;
+
+    border-radius: 30px;
+}
+
+
+.road-line {
+    position: absolute;
+
+    top: 25px;
+
+    left: 0;
+    right: 0;
+
+    height: 5px;
+
+    background: repeating-linear-gradient(
+        90deg,
+        #ffffff 0,
+        #ffffff 30px,
+        transparent 30px,
+        transparent 60px
+    );
+}
+
+
+/* =========================
+   WALKING PERSON
+========================= */
+
+.walker {
+    position: absolute;
+
+    left: 0;
+
+    bottom: 47px;
+
+    width: 50px;
+    height: 85px;
+
+    transform: translateX(0);
+
+    transition:
+        left 0.5s linear;
+
+    z-index: 5;
+}
+
+
+.person {
+    width: 45px;
+
+    height: 70px;
+
+    position: relative;
+
+    animation: walkingBounce 0.6s infinite alternate;
+}
+
+
+/* Head */
+
+.head {
+    position: absolute;
+
+    width: 20px;
+    height: 20px;
+
+    background: #e9ad80;
+
+    border-radius: 50%;
+
+    top: 0;
+    left: 13px;
+}
+
+
+/* Body */
+
+.body {
+    position: absolute;
+
+    width: 16px;
+    height: 30px;
+
+    background: #317b6c;
+
+    border-radius: 8px;
+
+    top: 20px;
+    left: 15px;
+}
+
+
+/* Arms */
+
+.arm {
+    position: absolute;
+
+    width: 6px;
+    height: 28px;
+
+    background: #e9ad80;
+
+    border-radius: 5px;
+
+    top: 22px;
+
+    transform-origin: top center;
+}
+
+
+.arm-left {
+    left: 10px;
+
+    transform: rotate(25deg);
+
+    animation: armLeft 0.6s infinite alternate;
+}
+
+
+.arm-right {
+    right: 9px;
+
+    transform: rotate(-25deg);
+
+    animation: armRight 0.6s infinite alternate;
+}
+
+
+/* Legs */
+
+.leg {
+    position: absolute;
+
+    width: 7px;
+    height: 28px;
+
+    background: #294f49;
+
+    border-radius: 5px;
+
+    top: 47px;
+
+    transform-origin: top center;
+}
+
+
+.leg-left {
+    left: 14px;
+
+    animation: legLeft 0.6s infinite alternate;
+}
+
+
+.leg-right {
+    right: 14px;
+
+    animation: legRight 0.6s infinite alternate;
+}
+
+
+/* Shadow */
+
+.walking-shadow {
+    position: absolute;
+
+    width: 40px;
+    height: 8px;
+
+    background: rgba(0, 0, 0, 0.12);
+
+    border-radius: 50%;
+
+    bottom: 0;
+
+    left: 5px;
+}
+
+
+/* Walking Animation */
+
+@keyframes walkingBounce {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-3px);
+    }
+
+}
+
+
+@keyframes armLeft {
+
+    from {
+        transform: rotate(25deg);
+    }
+
+    to {
+        transform: rotate(-25deg);
+    }
+
+}
+
+
+@keyframes armRight {
+
+    from {
+        transform: rotate(-25deg);
+    }
+
+    to {
+        transform: rotate(25deg);
+    }
+
+}
+
+
+@keyframes legLeft {
+
+    from {
+        transform: rotate(30deg);
+    }
+
+    to {
+        transform: rotate(-30deg);
+    }
+
+}
+
+
+@keyframes legRight {
+
+    from {
+        transform: rotate(-30deg);
+    }
+
+    to {
+        transform: rotate(30deg);
+    }
+
+}
+
+
+/* =========================
+   MILESTONES
+========================= */
+
+.milestones {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 20px;
+
+    padding: 0 30px;
+}
+
+
+.milestone {
+    text-align: center;
+}
+
+
+.milestone-circle {
+    width: 42px;
+    height: 42px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #edf4f1;
+
+    color: #78908a;
+
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+
+.milestone-circle.active {
+    background: #247a68;
+
+    color: white;
+
+    transform: scale(1.1);
+
+    box-shadow:
+        0 5px 15px rgba(36, 122, 104, 0.25);
+}
+
+
+.milestone span {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #81928e;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   POPUP
+========================= */
+
+.popup-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(18, 55, 47, 0.5);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: 0.3s;
+
+    z-index: 100;
+}
+
+
+.popup-overlay.show {
+    opacity: 1;
+
+    visibility: visible;
+}
+
+
+.popup {
+    width: 100%;
+
+    max-width: 430px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    transform: scale(0.8);
+
+    transition: 0.3s;
+}
+
+
+.popup-overlay.show .popup {
+    transform: scale(1);
+}
+
+
+.popup-icon {
+    font-size: 65px;
+
+    margin-bottom: 15px;
+}
+
+
+.popup h2 {
+    color: #174f43;
+
+    font-size: 26px;
+
+    margin-bottom: 10px;
+}
+
+
+.popup p {
+    color: #71847f;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+.popup-btn {
+    border: none;
+
+    background: #247a68;
+
+    color: white;
+
+    padding: 13px 30px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    font-size: 15px;
+}
+
+
+.popup-btn:hover {
+    background: #1b6556;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding-top: 25px;
+    }
+
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+
+    .setup-card,
+    .timer-card,
+    .journey-card {
+        padding: 22px 15px;
+    }
+
+
+    .timer {
+        font-size: 55px;
+    }
+
+
+    .progress-container {
+        width: 95%;
+    }
+
+
+    .journey {
+        gap: 5px;
+    }
+
+
+    .start-point,
+    .end-point {
+        width: 55px;
+    }
+
+
+    .point-icon {
+        width: 42px;
+        height: 42px;
+
+        font-size: 20px;
+    }
+
+
+    .walking-area {
+        height: 130px;
+    }
+
+
+    .milestones {
+        padding: 0 5px;
+    }
+
+
+    .custom-input {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+
+    .custom-input input {
+        width: 100%;
+        max-width: 200px;
+    }
+
+
+    #setCustomBtn {
+        width: 100%;
+        max-width: 200px;
+    }
+
+}

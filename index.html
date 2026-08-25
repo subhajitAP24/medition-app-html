@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meditation Journey</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span>🧘</span>
+                <h1>Meditation Journey</h1>
+            </div>
+
+            <p>Relax your mind. Focus your breath. Complete your journey.</p>
+        </header>
+
+
+        <!-- Main Container -->
+        <main class="container">
+
+            <!-- Setup Card -->
+            <section class="setup-card">
+
+                <h2>Set Your Meditation Time</h2>
+
+                <p class="subtitle">
+                    Choose how long you want to meditate
+                </p>
+
+                <div class="time-options">
+
+                    <button class="time-btn" data-minutes="1">
+                        1 Minute
+                    </button>
+
+                    <button class="time-btn" data-minutes="5">
+                        5 Minutes
+                    </button>
+
+                    <button class="time-btn" data-minutes="10">
+                        10 Minutes
+                    </button>
+
+                    <button class="time-btn" data-minutes="15">
+                        15 Minutes
+                    </button>
+
+                    <button class="time-btn" data-minutes="20">
+                        20 Minutes
+                    </button>
+
+                </div>
+
+                <div class="custom-time">
+
+                    <label for="customMinutes">
+                        Or enter your own time
+                    </label>
+
+                    <div class="custom-input">
+
+                        <input
+                            type="number"
+                            id="customMinutes"
+                            min="1"
+                            max="180"
+                            placeholder="Minutes"
+                        >
+
+                        <button id="setCustomBtn">
+                            Set Time
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Timer Card -->
+            <section class="timer-card">
+
+                <div class="status" id="status">
+                    Ready to meditate
+                </div>
+
+                <div class="timer" id="timer">
+                    00:00
+                </div>
+
+                <div class="timer-label">
+                    Remaining Time
+                </div>
+
+
+                <!-- Progress -->
+                <div class="progress-container">
+
+                    <div class="progress-info">
+
+                        <span>Start</span>
+
+                        <span id="percentage">
+                            0%
+                        </span>
+
+                        <span>Complete</span>
+
+                    </div>
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-fill"
+                            id="progressFill"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Controls -->
+                <div class="controls">
+
+                    <button
+                        class="control-btn start-btn"
+                        id="startBtn"
+                    >
+                        ▶ Start Meditation
+                    </button>
+
+                    <button
+                        class="control-btn pause-btn"
+                        id="pauseBtn"
+                        disabled
+                    >
+                        ⏸ Pause
+                    </button>
+
+                    <button
+                        class="control-btn reset-btn"
+                        id="resetBtn"
+                    >
+                        ↻ Reset
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Walking Journey -->
+            <section class="journey-card">
+
+                <div class="journey-header">
+
+                    <div>
+                        <h2>Your Meditation Journey</h2>
+
+                        <p>
+                            Your journey starts here and ends with completion.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Journey Track -->
+                <div class="journey">
+
+                    <div class="start-point">
+
+                        <div class="point-icon">
+                            🧘
+                        </div>
+
+                        <span>Start</span>
+
+                    </div>
+
+
+                    <div class="walking-area">
+
+                        <div class="road">
+
+                            <div class="road-line"></div>
+
+                        </div>
+
+
+                        <!-- Walking Person -->
+                        <div
+                            class="walker"
+                            id="walker"
+                        >
+
+                            <div class="person">
+
+                                <div class="head"></div>
+
+                                <div class="body"></div>
+
+                                <div class="arm arm-left"></div>
+
+                                <div class="arm arm-right"></div>
+
+                                <div class="leg leg-left"></div>
+
+                                <div class="leg leg-right"></div>
+
+                            </div>
+
+                            <div class="walking-shadow"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="end-point">
+
+                        <div class="point-icon">
+                            🏆
+                        </div>
+
+                        <span>Complete</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Journey Milestones -->
+                <div class="milestones">
+
+                    <div class="milestone">
+
+                        <div class="milestone-circle">
+                            25%
+                        </div>
+
+                        <span>Focus</span>
+
+                    </div>
+
+                    <div class="milestone">
+
+                        <div
+                            class="milestone-circle"
+                            id="halfMilestone"
+                        >
+                            50%
+                        </div>
+
+                        <span>Halfway</span>
+
+                    </div>
+
+                    <div class="milestone">
+
+                        <div class="milestone-circle">
+                            75%
+                        </div>
+
+                        <span>Deep Focus</span>
+
+                    </div>
+
+                    <div class="milestone">
+
+                        <div
+                            class="milestone-circle"
+                            id="completeMilestone"
+                        >
+                            100%
+                        </div>
+
+                        <span>Complete</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Popup -->
+        <div
+            class="popup-overlay"
+            id="popupOverlay"
+        >
+
+            <div class="popup">
+
+                <div
+                    class="popup-icon"
+                    id="popupIcon"
+                >
+                    🧘
+                </div>
+
+                <h2 id="popupTitle">
+                    Great Job!
+                </h2>
+
+                <p id="popupMessage">
+                    Keep going!
+                </p>
+
+                <button
+                    class="popup-btn"
+                    id="popupBtn"
+                >
+                    Continue
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
